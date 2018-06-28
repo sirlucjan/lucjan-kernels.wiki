@@ -64,3 +64,8 @@ ACTION=="add|change", KERNEL=="sd[a-z]", ATTR{queue/rotational}=="1", ATTR{queue
 ```
 and run a command `sudo udevadm control --reload && sudo udevadm trigger`
 
+
+# Rebuke
+
+[GPLv2](https://www.gnu.org/licenses/gpl-2.0.html): this program is distributed in the hope that it will be useful, but **WITHOUT ANY WARRANTY**; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. Keep this in mind.
+
