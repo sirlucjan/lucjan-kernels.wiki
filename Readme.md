@@ -2,6 +2,10 @@
 ###### HP 850 G3 with Sixth Gen Intel Core i3/i5/i7 optimized.
 ###### linux-lucjan varies considerably from stock kernel. 
 ***
+
+# As of July 19, 2022, the project will cease to be developed. Thank you to all users for their willingness to use the project and bug reports.
+# I encourage all users to use [CachyOS kernels](https://github.com/CachyOS/linux-cachyos), in the development of which I will take an active part from now on.
+
 ###### linux-lucjan incorporates:
 
 * [bfq improvements](https://groups.google.com/forum/#!forum/bfq-iosched) - latest fixes authored by Paolo Valente and BFQ Team
@@ -26,7 +30,7 @@
 
 * [random fixes from CachyOS](https://github.com/CachyOS/linux-cachyos) - specific patches authored by CachyOS Team
 
-* [UKSMD](https://gitlab.com/post-factum/uksmd) - Userspace KSM helper daemon authored by Oleksandr Natalenko
+* [UKSMD](https://codeberg.org/pf-kernel/uksmd) - Userspace KSM helper daemon authored by Oleksandr Natalenko
 
 * [LL-patches](https://github.com/sirlucjan/kernel-patches/tree/master/5.18/ll-patches) / [LL-patches](https://gitlab.com/sirlucjan/kernel-patches/tree/master/5.18/ll-patches) - specific patches authored by Piotr Gorski
 
